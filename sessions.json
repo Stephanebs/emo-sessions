@@ -25,6 +25,17 @@
       "prix_ht": "390 €"
     },
     {
+      "code": "TDV-2027-02-11",
+      "formation": "TDV",
+      "debut": "2027-02-11",
+      "fin": "2027-02-11",
+      "statut": "ouverte",
+      "cloture": "2027-02-01",
+      "duree": "7h",
+      "jours": "Jeudi",
+      "prix_ht": "390 €"
+    },
+    {
       "code": "MGMT-2027-03-18",
       "formation": "MGMT",
       "debut": "2027-03-18",
@@ -135,5 +146,5 @@
       "prix_ht": "720 €"
     }
   ],
-  "genere_le": "2026-11-28T04:00:59.384Z"
+  "genere_le": "2026-12-01T11:01:39.760Z"
 }
