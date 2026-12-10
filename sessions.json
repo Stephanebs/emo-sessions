@@ -3,23 +3,12 @@
   "source": "Airtable Promo",
   "sessions": [
     {
-      "code": "MERC-2027-01-08",
-      "formation": "MERC",
-      "debut": "2027-01-08",
-      "fin": "2027-01-08",
-      "statut": "ouverte",
-      "cloture": "2026-12-29",
-      "duree": "7h",
-      "jours": "Vendredi",
-      "prix_ht": "280 €"
-    },
-    {
-      "code": "TDV-2027-02-03",
+      "code": "TDV-2027-01-27",
       "formation": "TDV",
-      "debut": "2027-02-03",
-      "fin": "2027-02-03",
+      "debut": "2027-01-27",
+      "fin": "2027-01-27",
       "statut": "ouverte",
-      "cloture": "2027-01-24",
+      "cloture": "2027-01-17",
       "duree": "7h",
       "jours": "Mercredi",
       "prix_ht": "390 €"
@@ -34,6 +23,17 @@
       "duree": "7h",
       "jours": "Jeudi",
       "prix_ht": "390 €"
+    },
+    {
+      "code": "MERC-2027-02-18",
+      "formation": "MERC",
+      "debut": "2027-02-18",
+      "fin": "2027-02-18",
+      "statut": "ouverte",
+      "cloture": "2027-02-08",
+      "duree": "7h",
+      "jours": "Vendredi",
+      "prix_ht": "280 €"
     },
     {
       "code": "MGMT-2027-03-18",
@@ -69,23 +69,12 @@
       "prix_ht": "390 €"
     },
     {
-      "code": "MERC-2027-06-15",
-      "formation": "MERC",
-      "debut": "2027-06-15",
-      "fin": "2027-06-15",
-      "statut": "ouverte",
-      "cloture": "2027-06-05",
-      "duree": "7h",
-      "jours": "Mardi",
-      "prix_ht": "280 €"
-    },
-    {
-      "code": "MGMT-2027-06-24",
+      "code": "MGMT-2027-06-09",
       "formation": "MGMT",
-      "debut": "2027-06-24",
-      "fin": "2027-06-24",
+      "debut": "2027-06-09",
+      "fin": "2027-06-09",
       "statut": "ouverte",
-      "cloture": "2027-06-14",
+      "cloture": "2027-05-30",
       "duree": "8h",
       "jours": "Jeudi",
       "prix_ht": "720 €"
@@ -102,34 +91,34 @@
       "prix_ht": "720 €"
     },
     {
-      "code": "MERC-2027-10-26",
+      "code": "MERC-2027-09-15",
       "formation": "MERC",
-      "debut": "2027-10-26",
-      "fin": "2027-10-26",
+      "debut": "2027-09-15",
+      "fin": "2027-09-15",
       "statut": "ouverte",
-      "cloture": "2027-10-16",
+      "cloture": "2027-09-05",
       "duree": "7h",
       "jours": "Mardi",
       "prix_ht": "280 €"
     },
     {
-      "code": "ACHA-2027-10-29",
+      "code": "ACHA-2027-09-24",
       "formation": "ACHA",
-      "debut": "2027-10-29",
-      "fin": "2027-10-29",
+      "debut": "2027-09-24",
+      "fin": "2027-09-24",
       "statut": "ouverte",
-      "cloture": "2027-10-19",
+      "cloture": "2027-09-14",
       "duree": "8h",
       "jours": "Vendredi",
       "prix_ht": "720 €"
     },
     {
-      "code": "TDV-2027-11-09",
+      "code": "TDV-2027-10-07",
       "formation": "TDV",
-      "debut": "2027-11-09",
-      "fin": "2027-11-09",
+      "debut": "2027-10-07",
+      "fin": "2027-10-07",
       "statut": "ouverte",
-      "cloture": "2027-10-30",
+      "cloture": "2027-09-27",
       "duree": "7h",
       "jours": "Mardi",
       "prix_ht": "390 €"
@@ -144,7 +133,18 @@
       "duree": "8h",
       "jours": "Mercredi",
       "prix_ht": "720 €"
+    },
+    {
+      "code": "MERC-2027-11-26",
+      "formation": "MERC",
+      "debut": "2027-11-26",
+      "fin": "2027-11-26",
+      "statut": "ouverte",
+      "cloture": "2027-11-16",
+      "duree": "7h",
+      "jours": "Mardi",
+      "prix_ht": "280 €"
     }
   ],
-  "genere_le": "2026-12-01T11:01:39.760Z"
+  "genere_le": "2026-12-10T11:01:37.175Z"
 }
