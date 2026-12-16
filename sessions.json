@@ -36,6 +36,17 @@
       "prix_ht": "280 €"
     },
     {
+      "code": "ACHA-2027-03-11",
+      "formation": "ACHA",
+      "debut": "2027-03-11",
+      "fin": "2027-03-19",
+      "statut": "ouverte",
+      "cloture": "2027-03-01",
+      "duree": "8h",
+      "jours": "Jeudi",
+      "prix_ht": "720 €"
+    },
+    {
       "code": "MGMT-2027-03-18",
       "formation": "MGMT",
       "debut": "2027-03-18",
@@ -44,17 +55,6 @@
       "cloture": "2027-03-08",
       "duree": "8h",
       "jours": "Jeudi",
-      "prix_ht": "720 €"
-    },
-    {
-      "code": "ACHA-2027-03-19",
-      "formation": "ACHA",
-      "debut": "2027-03-19",
-      "fin": "2027-03-19",
-      "statut": "ouverte",
-      "cloture": "2027-03-09",
-      "duree": "8h",
-      "jours": "Vendredi",
       "prix_ht": "720 €"
     },
     {
@@ -146,5 +146,5 @@
       "prix_ht": "280 €"
     }
   ],
-  "genere_le": "2026-12-10T11:01:37.175Z"
+  "genere_le": "2026-12-16T12:01:23.134Z"
 }
