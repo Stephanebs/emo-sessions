@@ -47,12 +47,12 @@
       "prix_ht": "720 €"
     },
     {
-      "code": "MGMT-2027-03-18",
+      "code": "MGMT-2027-03-16",
       "formation": "MGMT",
-      "debut": "2027-03-18",
-      "fin": "2027-03-18",
+      "debut": "2027-03-16",
+      "fin": "2027-03-16",
       "statut": "ouverte",
-      "cloture": "2027-03-08",
+      "cloture": "2027-03-06",
       "duree": "8h",
       "jours": "Jeudi",
       "prix_ht": "720 €"
@@ -69,12 +69,12 @@
       "prix_ht": "390 €"
     },
     {
-      "code": "MGMT-2027-06-09",
+      "code": "MGMT-2027-06-10",
       "formation": "MGMT",
-      "debut": "2027-06-09",
-      "fin": "2027-06-09",
+      "debut": "2027-06-10",
+      "fin": "2027-06-10",
       "statut": "ouverte",
-      "cloture": "2027-05-30",
+      "cloture": "2027-05-31",
       "duree": "8h",
       "jours": "Jeudi",
       "prix_ht": "720 €"
@@ -124,12 +124,12 @@
       "prix_ht": "390 €"
     },
     {
-      "code": "MGMT-2027-11-17",
+      "code": "MGMT-2027-11-18",
       "formation": "MGMT",
-      "debut": "2027-11-17",
-      "fin": "2027-11-17",
+      "debut": "2027-11-18",
+      "fin": "2027-11-18",
       "statut": "ouverte",
-      "cloture": "2027-11-07",
+      "cloture": "2027-11-08",
       "duree": "8h",
       "jours": "Mercredi",
       "prix_ht": "720 €"
@@ -146,5 +146,5 @@
       "prix_ht": "280 €"
     }
   ],
-  "genere_le": "2026-12-17T05:01:25.421Z"
+  "genere_le": "2026-12-18T12:02:46.030Z"
 }
